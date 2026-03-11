@@ -1,0 +1,6 @@
+api -> auth
+api -> database
+auth -> database
+frontend -> api
+worker -> queue
+queue -> database
